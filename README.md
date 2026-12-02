@@ -1,10 +1,10 @@
-# 🛡️ Radahn — monitor defensivo de rede doméstica
+#  Radahn — monitor defensivo de rede doméstica
 
 O Radahn compara o **tráfego real** de cada dispositivo com o **tráfego esperado**,
 previsto por **Regressão Linear**, e classifica o que foge do padrão como
 **Normal**, **Atenção** ou **Crítico**. Começa com dados simulados e tem um dashboard em Streamlit.
 
-> ⚠️ **Uso ético:** somente para monitoramento defensivo de redes que você administra
+> **Uso ético:** somente para monitoramento defensivo de redes que você administra
 > ou tem autorização para monitorar. O Radahn é passivo: não faz varredura, não ataca
 > e não bloqueia nada. Ele só lê números que a própria rede já produz.
 
