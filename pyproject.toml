@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radahn"
+version = "0.2.0"
+description = "Monitor defensivo de rede doméstica com regressão linear"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy>=1.24", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.42", "plotly>=6.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+radahn = "radahn.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["radahn*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
